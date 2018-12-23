@@ -30,7 +30,7 @@ aws_secret_access_key =
 
 ### Get all messages
 Example Request:
-curl --location --request GET "vunitish.tk/msgs"
+`curl --location --request GET "vunitish.tk/msgs"`
 sample out put:
 [
     {
