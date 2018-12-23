@@ -15,6 +15,15 @@ Welcome to the MeanStackDockerAwsApp wiki!
 * 1. hostpath: "{{playbook_dir}}/hosts"
 * 1. app_code: "/tmp/MeanStackDockerAwsApp/app"
 * 1. git_cmd: "git clone https://github.com/nitishvu/MeanStackDockerAwsApp.git"
+
+3)add aws credtials to below file
+cat ~/.aws/credentials
+[default]
+aws_access_key_id =
+aws_secret_access_key =
+4) create ec2 instance and deploy mean app docker
+   a)cd MeanStackDockerAwsApp/infra
+   b)ansible-playbook  site.yml
   
 
 
