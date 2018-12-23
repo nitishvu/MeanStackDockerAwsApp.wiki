@@ -4,18 +4,17 @@ Welcome to the MeanStackDockerAwsApp wiki!
 2) update below file with required values
   **MeanStackDockerAwsApp/infra/group_vars/all**
    sample entries:
-`region: ap-south-1
-instance_type: t2.nano
-keypair: nitish-ec2 # pem file name
-ami: ami-0d773a3b7bb2bb1c1  # Ubuntu 18.04 LTS
-project_name: meanapp
-env: staging
-app_code_user: "ubuntu" # remote user
-hoststring: "ansible_ssh_user=ubuntu ansible_ssh_private_key_file=../../aws-private.pem"
-hostpath: "{{playbook_dir}}/hosts"
-app_code: "/tmp/MeanStackDockerAwsApp/app"
-git_cmd: "git clone https://github.com/nitishvu/MeanStackDockerAwsApp.git"
-`
-   
+* 1. region: ap-south-1
+* 1. instance_type: t2.nano
+* 1. keypair: nitish-ec2 # pem file name
+* 1. ami: ami-0d773a3b7bb2bb1c1  # Ubuntu 18.04 LTS
+* 1. project_name: meanapp
+* 1. env: staging
+* 1. app_code_user: "ubuntu" # remote user
+* 1. hoststring: "ansible_ssh_user=ubuntu ansible_ssh_private_key_file=../../aws-private.pem"
+* 1. hostpath: "{{playbook_dir}}/hosts"
+* 1. app_code: "/tmp/MeanStackDockerAwsApp/app"
+* 1. git_cmd: "git clone https://github.com/nitishvu/MeanStackDockerAwsApp.git"
+  
 
 
